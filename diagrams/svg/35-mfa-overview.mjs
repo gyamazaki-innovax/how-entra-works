@@ -228,11 +228,12 @@ export const figures = [
       { title: 'mfa が付く方法', tone: 'ok', cols: 3, rowHeight: 92, items: [
         { name: 'Authenticator のプッシュ通知', detail: 'rsa, ngcmfa, mfa', icon: 'smartphone' },
         { name: 'Authenticator の TOTP', detail: 'totp, mfa', icon: 'timer' },
-        { name: 'SMS', detail: 'sms, mfa', icon: 'smartphone' },
-        { name: '音声通話', detail: 'tel, mfa', icon: 'smartphone' },
         { name: 'FIDO2・パスキー', detail: 'fido, mfa', icon: 'key-round' },
         { name: 'Windows Hello for Business', detail: 'hwk, mfa, ngcmfa', icon: 'scan-face' },
-        { name: '一時アクセス パス', detail: 'otp, mfa', icon: 'clock' }] }
+        { name: '一時アクセス パス', detail: 'otp, mfa', icon: 'clock' }] },
+      { title: '2027年2月から提供終了（第36章）', tone: 'weak', cols: 3, rowHeight: 84, items: [
+        { name: 'SMS', detail: 'sms, mfa', icon: 'smartphone' },
+        { name: '音声通話', detail: 'tel, mfa', icon: 'smartphone' }] }
     ] }],
     footer: 'パスキーや Windows Hello for Business は、MFAが要求されていないサインインでも mfa が付く' },
 

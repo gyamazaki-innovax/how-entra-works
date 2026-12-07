@@ -3,6 +3,7 @@
 const ID = n => `36-authentication-methods-policy-${String(n).padStart(2, '0')}`;
 const OK = t => ({ title: t, detail: '', tone: 'ok' });
 const NO = '—';
+const END = { title: '提供終了へ', detail: '2027年2月から', tone: 'ng' };
 
 export const figures = [
   // 図36-1
@@ -63,13 +64,12 @@ export const figures = [
         { title: 'Authenticator（パスワードレス）', cells: [OK('使える'), NO, NO] },
         { title: 'Authenticator（プッシュ通知）', cells: [NO, OK('使える'), OK('使える')] },
         { title: 'ソフトウェア OATH トークン', cells: [NO, OK('使える'), OK('使える')] },
-        { title: 'SMS', cells: [OK('使える（SMS サインイン）'), OK('使える'), OK('使える')] },
-        { title: '音声通話', cells: [NO, OK('使える'), OK('使える')] },
         { title: 'メール OTP', cells: [NO, 'ゲストのサインインと\nパスワード リセットのみ', OK('使える')] },
         { title: '一時アクセス パス', cells: [OK('使える'), OK('使える'), NO] },
-        { title: 'パスワード', cells: [OK('使える'), NO, NO] }
+        { title: 'パスワード', cells: [OK('使える'), NO, NO] },
+        { title: 'SMS・音声通話', cells: [END, END, END] }
       ] }],
-    footer: '秘密の質問はパスワード リセット専用。認証方法ポリシーではまだ管理できない' },
+    footer: 'SMSと音声通話がなくなると、パスワード リセットに使える方法は Authenticator、OATH トークン、メール OTP になる', footerStrong: true },
 
   // 図36-5
   { id: ID(5), title: '旧来の2つのポリシー', message: 'MFA用とパスワード リセット用で、方法の一覧を別々に持っていた',
@@ -205,7 +205,7 @@ export const figures = [
       { name: '4　証明書ベースの認証', detail: '2026年3月18日に順位を変更', icon: 'file-text' },
       { name: '5　Authenticator の通知', detail: '', icon: 'smartphone' },
       { name: '6　時間ベースのワンタイム パスワード', detail: '', icon: 'timer' },
-      { name: '7　電話（SMS・音声通話）', detail: '', icon: 'phone' },
+      { name: '7　電話（SMS・音声通話）', detail: '2027年2月から提供終了', icon: 'phone' },
       { name: '8　QR コード', detail: '第1要素のみ', icon: 'qr-code' },
       { name: '9　パスワード', detail: '第1要素のみ', icon: 'lock' }
     ] }] }],
@@ -223,11 +223,11 @@ export const figures = [
 
   // 図36-16
   { id: ID(16), title: '「登録済み」と「使える」は別の項目', message: '登録状況のレポートでは、2つの項目を区別して読む',
-    blocks: [{ type: 'matrix', labelWidth: 230, rowHeight: 84, columns: [{ title: 'isMfaRegistered' }, { title: 'isMfaCapable' }],
+    blocks: [{ type: 'matrix', labelWidth: 330, rowHeight: 84, columns: [{ title: 'isMfaRegistered' }, { title: 'isMfaCapable' }],
       rows: [
         { title: '意味', cells: ['MFAに使える強さの方法を\n登録している', '登録していて、かつ\nその方法がポリシーで許可されている'] },
-        { title: 'SMSだけを登録した人\nSMSは許可されている', cells: [OK('true'), OK('true')] },
-        { title: 'SMSだけを登録した人\nSMSをポリシーで無効にした', cells: [OK('true'), { title: 'false', detail: '次にMFAを求められると登録へ', tone: 'ng' }] },
+        { title: '認証アプリのコードだけを登録した人\nその方法は許可されている', cells: [OK('true'), OK('true')] },
+        { title: '認証アプリのコードだけを登録した人\nその方法をポリシーで無効にした', cells: [OK('true'), { title: 'false', detail: '次にMFAを求められると登録へ', tone: 'ng' }] },
         { title: '何も登録していない人', cells: [{ title: 'false', detail: '', tone: 'ng' }, { title: 'false', detail: '', tone: 'ng' }] }
       ] }],
     footer: '方法を無効にする前に、その方法しか持たないユーザーを isMfaCapable の変化で見積もれる' },

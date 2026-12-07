@@ -271,8 +271,8 @@ MFAの要求と充足は、サインイン ログで確認します。見る場�
 | パスワード | `pwd` |
 | Authenticator のプッシュ通知 | `rsa`, `ngcmfa`, `mfa` |
 | Authenticator の TOTP | `totp`, `mfa` |
-| SMS | `sms`, `mfa` |
-| 音声通話 | `tel`, `mfa` |
+| SMS（2027年2月から提供終了。第36章） | `sms`, `mfa` |
+| 音声通話（2027年2月から提供終了。第36章） | `tel`, `mfa` |
 | FIDO2 セキュリティ キー、パスキー | `fido`, `mfa` |
 | Windows Hello for Business | `hwk`, `mfa`, `ngcmfa` |
 | 一時アクセス パス | `otp`, `mfa` |
