@@ -1,0 +1,54 @@
+How Entra ID works (how-entra-works)
+
+1. Text, tables, original figures and figure definitions
+
+Except where noted below, the text, tables and figures of this work, and the figure
+definitions in diagrams/svg/, are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/
+(legal code: https://creativecommons.org/licenses/by/4.0/legalcode).
+
+  Copyright (c) 2026 Genki Yamazaki (InnovaX Inc.)
+
+本文、表、本書で作った図、および diagrams/svg/ の図の定義は、下の例外を除き、
+クリエイティブ・コモンズ 表示 4.0 国際ライセンス（CC BY 4.0）で提供します。
+
+2. Tools (tools/svgfig/)
+
+The figure drawing tools in tools/svgfig/ come from "How the Active Directory works 2026"
+(https://github.com/murasamelabo/how-ad-works) and are licensed under the MIT License.
+This repository changes one line of parts.mjs (the font list).
+
+tools/svgfig/ の作図の道具は「How the Active Directory works 2026」
+（https://github.com/murasamelabo/how-ad-works）のもので、MIT ライセンスです。
+本リポジトリでは parts.mjs の1行（フォントの候補）だけを変更しています。
+
+  Copyright (c) 2026 murasamelabo
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this
+  software and associated documentation files (the "Software"), to deal in the Software
+  without restriction, including without limitation the rights to use, copy, modify,
+  merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to the following
+  conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies
+  or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+  INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+  PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+  HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+  CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+  OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+3. Exceptions
+
+- Icons in the figures are from Lucide (https://lucide.dev/), licensed under the ISC
+  License. 図のアイコンは Lucide のもので、ISC ライセンスに従います。
+- Screenshots show the user interface of Microsoft products. The rights to that user
+  interface belong to Microsoft; it is not covered by the CC BY 4.0 license above.
+  画面に写る Microsoft の製品の UI の権利は Microsoft にあり、上の CC BY 4.0 の対象外です。
+- Microsoft, Microsoft Entra, Microsoft 365, Azure, Windows and Active Directory are
+  trademarks of the Microsoft group of companies. Other company and product names are
+  trademarks or registered trademarks of their respective owners.
