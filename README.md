@@ -31,6 +31,7 @@ Entra ID はクラウド サービスで、仕様が月単位で変わります�
 | 35 | [MFAの全体像：何がMFAを要求するのか](articles/35-mfa-overview.md) | ドラフト。第1〜3部は公式資料で確認済み、第4部は未検証 |
 | 36 | [認証方法ポリシーと登録：誰が、どの方法を、いつ登録できるのか](articles/36-authentication-methods-policy.md) | ドラフト。第1〜3部は公式資料で確認済み、第4部は未検証 |
 | 37 | [Microsoft Authenticator：1つのアプリに入っている4つの資格情報](articles/37-microsoft-authenticator.md) | ドラフト。第1〜3部は公式資料で確認済み、第4部は未検証 |
+| 38 | [OATH トークンと電話：確認コードの仕組みと、SMS・音声通話の終わり方](articles/38-oath-and-phone.md) | ドラフト。第1〜3部は公式資料で確認済み、第4部は未検証。提供終了後の動作は2027年2月以降に要確認 |
 
 ## 章立て（予定）
 
